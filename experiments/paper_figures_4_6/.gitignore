@@ -1,0 +1,11 @@
+work/
+cache/
+datasets/
+checkpoints/
+*.csv
+*.safetensors
+*.log
+*.pdf
+*.eps
+*.fig
+*.png

@@ -1,0 +1,15 @@
+{
+  "hashes": {
+    "legacy_src/PDD.py": "0754907b998f6eb5f7ddcae00d60b90d5ce56b74d3f3eec1d86eba49bfab0138",
+    "legacy_src/dotdic.py": "02522822d8ca162a94f3715e230e708e856e7b03f603d806a04b71e023bbfe35",
+    "config/config_1.json": "4d1c66e6fea2b32e2f311c0056b7d62648e565bde0c88883f3aa8f2db53733ce",
+    "config/config_2.json": "d311339a06a245e32c8f6c2c33423d9948fba47d45acb9492d5ae56c891f6135",
+    "rank_fig5_model.py": "3c4906a7810223c4103b13061b2eaf95e1408e4a46de85e98aeee6c97a95b2e5",
+    "run_rank_pdd.py": "d8ce3d035f4f8d04ae1fe7a39ad6725cfbc05c06c5a79dc855c3b8b97a299fd9",
+    "test128.npy": "0dc3044a7d146c97210f9c177bf7c9c47f2a431102b5ea5ed56f0ed51b8102f2",
+    "test_channel.json": "4cdd86b93a023d637a21ad511fdc1abbeaa8565cde8512b160bfbc08e77209fd"
+  },
+  "tau_cpu": 0.005,
+  "tau_bw": 0.005,
+  "minimum": 5
+}

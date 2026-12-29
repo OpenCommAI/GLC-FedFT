@@ -1,0 +1,74 @@
+{
+  "pdd_src/config/config_1.json": {
+    "file": "common/config/config_1.json",
+    "sha256": "4d1c66e6fea2b32e2f311c0056b7d62648e565bde0c88883f3aa8f2db53733ce"
+  },
+  "pdd_src/config/config_2.json": {
+    "file": "common/config/config_2.json",
+    "sha256": "d311339a06a245e32c8f6c2c33423d9948fba47d45acb9492d5ae56c891f6135"
+  },
+  "pdd_src/legacy_src/dotdic.py": {
+    "file": "models/dotdic.py",
+    "sha256": "02522822d8ca162a94f3715e230e708e856e7b03f603d806a04b71e023bbfe35"
+  },
+  "pdd_src/legacy_src/PDD.py": {
+    "file": "models/PDD.py",
+    "sha256": "0754907b998f6eb5f7ddcae00d60b90d5ce56b74d3f3eec1d86eba49bfab0138"
+  },
+  "pdd_src/rank_fig5_model.py": {
+    "file": "common/rank_fig5_model.py",
+    "sha256": "3c4906a7810223c4103b13061b2eaf95e1408e4a46de85e98aeee6c97a95b2e5"
+  },
+  "pdd_src/run_rank_pdd.py": {
+    "file": "pdd/run_rank_pdd.py",
+    "sha256": "d8ce3d035f4f8d04ae1fe7a39ad6725cfbc05c06c5a79dc855c3b8b97a299fd9"
+  },
+  "pdd_src/test128.npy": {
+    "file": "common/test128.npy",
+    "sha256": "0dc3044a7d146c97210f9c177bf7c9c47f2a431102b5ea5ed56f0ed51b8102f2"
+  },
+  "pdd_src/test_channel.json": {
+    "file": "common/test_channel.json",
+    "sha256": "4cdd86b93a023d637a21ad511fdc1abbeaa8565cde8512b160bfbc08e77209fd"
+  },
+  "solver/config/config_1.json": {
+    "file": "common/config/config_1.json",
+    "sha256": "4d1c66e6fea2b32e2f311c0056b7d62648e565bde0c88883f3aa8f2db53733ce"
+  },
+  "solver/config/config_2.json": {
+    "file": "common/config/config_2.json",
+    "sha256": "d311339a06a245e32c8f6c2c33423d9948fba47d45acb9492d5ae56c891f6135"
+  },
+  "solver/legacy_src/dotdic.py": {
+    "file": "models/dotdic.py",
+    "sha256": "02522822d8ca162a94f3715e230e708e856e7b03f603d806a04b71e023bbfe35"
+  },
+  "solver/legacy_src/unfolding_allnetwork.py": {
+    "file": "models/unfolding_allnetwork.py",
+    "sha256": "3a7f2bb4d6e89399a55d4a9f204c6ef733338f703b9ec775833ea7e0101c37da"
+  },
+  "solver/legacy_src/unfolding_allnetwork_meta.py": {
+    "file": "models/unfolding_allnetwork_meta.py",
+    "sha256": "58f4d10fd73b6c40cd43cedd1d1bdcd448bec5ddf1bd4fe5d7e23578257ab490"
+  },
+  "solver/mdu_train_stable.py": {
+    "file": "mdu/train_stable.py",
+    "sha256": "7c5476051abf5e9e2853de66696d8015bc1b025f2672d192e6e02b4890d7714d"
+  },
+  "solver/run_rank_unfolded.py": {
+    "file": "common/run_rank_unfolded.py",
+    "sha256": "262709e6b7aeeafd6f4f4f4590ec7d5d540de1fe3300ef60c1307cea3633c270"
+  },
+  "solver/test128.npy": {
+    "file": "common/test128.npy",
+    "sha256": "0dc3044a7d146c97210f9c177bf7c9c47f2a431102b5ea5ed56f0ed51b8102f2"
+  },
+  "solver/test_channel.json": {
+    "file": "common/test_channel.json",
+    "sha256": "4cdd86b93a023d637a21ad511fdc1abbeaa8565cde8512b160bfbc08e77209fd"
+  },
+  "solver/train_stable.py": {
+    "file": "du/train_stable.py",
+    "sha256": "83b9200e66119fa8a1ed398f85b69776b0cbc4c8df00fcf738f6e965c9976668"
+  }
+}

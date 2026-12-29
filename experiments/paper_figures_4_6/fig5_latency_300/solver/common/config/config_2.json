@@ -1,0 +1,27 @@
+{
+    "epochs": 200,
+    "iterations": 50,
+    "iteration1s":50,
+    "nsteps": 10,
+    "lr": 0.005,
+    "local_lr": 0.0005,
+    "global_lr": 0.001,
+    "N": 2,
+    "M": 3,
+    "S": 1,
+    "L": 1,
+    "H": 1,
+    "W": 1,
+    "G": 1,
+    "sigmoid": 0.005,
+    "deta": 0.02,
+    "r_max": 64,
+    "r_a": 6,
+    "r_b": 12,
+    "batch_size": 128,
+    "tau": 0.05,
+    "outer_iters": 200,
+    "inner_steps": 10
+
+
+}

@@ -1,0 +1,1238 @@
+{
+  "run_id": "alpha050_seed42",
+  "num_clients": 20,
+  "partition": "dirichlet",
+  "alpha": 0.5,
+  "global_frac": 0.03,
+  "personal_expand": 5.0,
+  "personal_min": 2500,
+  "extras_replace": true,
+  "balance_extras": true,
+  "seeds": {
+    "train": 42,
+    "test": 43,
+    "augmentation_and_sampling": 42
+  },
+  "cache": "cache/alpha050_seed42",
+  "dataset_sizes": [
+    {
+      "client": 0,
+      "train_global_n": 627,
+      "train_personal_n": 20900,
+      "test_n": 273
+    },
+    {
+      "client": 1,
+      "train_global_n": 384,
+      "train_personal_n": 12820,
+      "test_n": 1025
+    },
+    {
+      "client": 2,
+      "train_global_n": 264,
+      "train_personal_n": 8815,
+      "test_n": 488
+    },
+    {
+      "client": 3,
+      "train_global_n": 194,
+      "train_personal_n": 6470,
+      "test_n": 802
+    },
+    {
+      "client": 4,
+      "train_global_n": 259,
+      "train_personal_n": 8660,
+      "test_n": 510
+    },
+    {
+      "client": 5,
+      "train_global_n": 461,
+      "train_personal_n": 15395,
+      "test_n": 498
+    },
+    {
+      "client": 6,
+      "train_global_n": 241,
+      "train_personal_n": 8035,
+      "test_n": 468
+    },
+    {
+      "client": 7,
+      "train_global_n": 234,
+      "train_personal_n": 7805,
+      "test_n": 622
+    },
+    {
+      "client": 8,
+      "train_global_n": 462,
+      "train_personal_n": 15400,
+      "test_n": 542
+    },
+    {
+      "client": 9,
+      "train_global_n": 563,
+      "train_personal_n": 18790,
+      "test_n": 620
+    },
+    {
+      "client": 10,
+      "train_global_n": 200,
+      "train_personal_n": 6685,
+      "test_n": 360
+    },
+    {
+      "client": 11,
+      "train_global_n": 565,
+      "train_personal_n": 18855,
+      "test_n": 159
+    },
+    {
+      "client": 12,
+      "train_global_n": 270,
+      "train_personal_n": 9030,
+      "test_n": 351
+    },
+    {
+      "client": 13,
+      "train_global_n": 321,
+      "train_personal_n": 10730,
+      "test_n": 377
+    },
+    {
+      "client": 14,
+      "train_global_n": 444,
+      "train_personal_n": 14830,
+      "test_n": 496
+    },
+    {
+      "client": 15,
+      "train_global_n": 419,
+      "train_personal_n": 13985,
+      "test_n": 594
+    },
+    {
+      "client": 16,
+      "train_global_n": 624,
+      "train_personal_n": 20830,
+      "test_n": 556
+    },
+    {
+      "client": 17,
+      "train_global_n": 410,
+      "train_personal_n": 13685,
+      "test_n": 279
+    },
+    {
+      "client": 18,
+      "train_global_n": 321,
+      "train_personal_n": 10720,
+      "test_n": 424
+    },
+    {
+      "client": 19,
+      "train_global_n": 226,
+      "train_personal_n": 7560,
+      "test_n": 556
+    }
+  ],
+  "client_label_counts": [
+    {
+      "client": 0,
+      "raw_train": [
+        847,
+        40,
+        911,
+        6,
+        1453,
+        227,
+        10,
+        94,
+        591,
+        1
+      ],
+      "train_personal": [
+        2519,
+        1712,
+        2583,
+        1678,
+        3125,
+        1899,
+        1682,
+        1766,
+        2263,
+        1673
+      ],
+      "train_global": [
+        70,
+        50,
+        98,
+        51,
+        92,
+        57,
+        48,
+        53,
+        58,
+        50
+      ],
+      "test": [
+        33,
+        25,
+        26,
+        56,
+        70,
+        12,
+        1,
+        28,
+        19,
+        3
+      ]
+    },
+    {
+      "client": 1,
+      "raw_train": [
+        267,
+        705,
+        123,
+        594,
+        17,
+        1,
+        3,
+        703,
+        26,
+        125
+      ],
+      "train_personal": [
+        1292,
+        1731,
+        1148,
+        1621,
+        1043,
+        1026,
+        1028,
+        1730,
+        1051,
+        1150
+      ],
+      "train_global": [
+        44,
+        57,
+        28,
+        49,
+        24,
+        39,
+        37,
+        48,
+        30,
+        28
+      ],
+      "test": [
+        199,
+        304,
+        64,
+        12,
+        152,
+        13,
+        51,
+        53,
+        170,
+        7
+      ]
+    },
+    {
+      "client": 2,
+      "raw_train": [
+        271,
+        73,
+        276,
+        43,
+        136,
+        599,
+        252,
+        55,
+        24,
+        34
+      ],
+      "train_personal": [
+        977,
+        778,
+        982,
+        748,
+        841,
+        1304,
+        957,
+        760,
+        729,
+        739
+      ],
+      "train_global": [
+        25,
+        21,
+        32,
+        26,
+        20,
+        34,
+        34,
+        18,
+        26,
+        28
+      ],
+      "test": [
+        66,
+        49,
+        26,
+        1,
+        0,
+        0,
+        127,
+        31,
+        45,
+        143
+      ]
+    },
+    {
+      "client": 3,
+      "raw_train": [
+        25,
+        3,
+        45,
+        38,
+        25,
+        34,
+        84,
+        303,
+        737,
+        0
+      ],
+      "train_personal": [
+        543,
+        520,
+        562,
+        557,
+        542,
+        552,
+        602,
+        820,
+        1255,
+        517
+      ],
+      "train_global": [
+        17,
+        17,
+        27,
+        18,
+        17,
+        18,
+        12,
+        21,
+        33,
+        14
+      ],
+      "test": [
+        9,
+        1,
+        413,
+        90,
+        82,
+        14,
+        46,
+        1,
+        131,
+        15
+      ]
+    },
+    {
+      "client": 4,
+      "raw_train": [
+        124,
+        765,
+        0,
+        494,
+        5,
+        91,
+        75,
+        66,
+        8,
+        104
+      ],
+      "train_personal": [
+        816,
+        1458,
+        693,
+        1187,
+        697,
+        783,
+        768,
+        760,
+        702,
+        796
+      ],
+      "train_global": [
+        23,
+        54,
+        20,
+        35,
+        20,
+        25,
+        22,
+        22,
+        22,
+        16
+      ],
+      "test": [
+        51,
+        6,
+        139,
+        9,
+        3,
+        3,
+        10,
+        43,
+        42,
+        204
+      ]
+    },
+    {
+      "client": 5,
+      "raw_train": [
+        924,
+        58,
+        394,
+        295,
+        518,
+        94,
+        145,
+        145,
+        9,
+        497
+      ],
+      "train_personal": [
+        2155,
+        1289,
+        1627,
+        1528,
+        1749,
+        1326,
+        1377,
+        1376,
+        1240,
+        1728
+      ],
+      "train_global": [
+        75,
+        35,
+        49,
+        48,
+        53,
+        33,
+        31,
+        37,
+        50,
+        50
+      ],
+      "test": [
+        28,
+        16,
+        0,
+        0,
+        17,
+        183,
+        69,
+        13,
+        51,
+        121
+      ]
+    },
+    {
+      "client": 6,
+      "raw_train": [
+        38,
+        153,
+        46,
+        270,
+        26,
+        18,
+        348,
+        405,
+        177,
+        126
+      ],
+      "train_personal": [
+        682,
+        796,
+        688,
+        912,
+        668,
+        661,
+        991,
+        1048,
+        820,
+        769
+      ],
+      "train_global": [
+        19,
+        29,
+        18,
+        31,
+        16,
+        17,
+        31,
+        30,
+        27,
+        23
+      ],
+      "test": [
+        259,
+        45,
+        12,
+        0,
+        4,
+        3,
+        0,
+        54,
+        78,
+        13
+      ]
+    },
+    {
+      "client": 7,
+      "raw_train": [
+        44,
+        30,
+        6,
+        413,
+        1,
+        3,
+        521,
+        11,
+        226,
+        306
+      ],
+      "train_personal": [
+        668,
+        655,
+        631,
+        1037,
+        625,
+        627,
+        1146,
+        635,
+        851,
+        930
+      ],
+      "train_global": [
+        28,
+        25,
+        13,
+        26,
+        16,
+        20,
+        37,
+        18,
+        27,
+        24
+      ],
+      "test": [
+        23,
+        26,
+        27,
+        91,
+        46,
+        105,
+        4,
+        219,
+        62,
+        19
+      ]
+    },
+    {
+      "client": 8,
+      "raw_train": [
+        220,
+        47,
+        100,
+        1249,
+        408,
+        1,
+        759,
+        101,
+        41,
+        154
+      ],
+      "train_personal": [
+        1452,
+        1279,
+        1332,
+        2481,
+        1640,
+        1233,
+        1991,
+        1333,
+        1273,
+        1386
+      ],
+      "train_global": [
+        42,
+        50,
+        36,
+        79,
+        46,
+        46,
+        69,
+        25,
+        37,
+        32
+      ],
+      "test": [
+        82,
+        90,
+        11,
+        40,
+        87,
+        66,
+        72,
+        9,
+        9,
+        76
+      ]
+    },
+    {
+      "client": 9,
+      "raw_train": [
+        453,
+        15,
+        244,
+        1,
+        237,
+        2119,
+        96,
+        87,
+        367,
+        139
+      ],
+      "train_personal": [
+        1956,
+        1519,
+        1747,
+        1504,
+        1740,
+        3623,
+        1599,
+        1590,
+        1870,
+        1642
+      ],
+      "train_global": [
+        50,
+        54,
+        54,
+        48,
+        51,
+        101,
+        46,
+        58,
+        56,
+        45
+      ],
+      "test": [
+        33,
+        58,
+        30,
+        30,
+        16,
+        34,
+        101,
+        180,
+        75,
+        63
+      ]
+    },
+    {
+      "client": 10,
+      "raw_train": [
+        428,
+        5,
+        323,
+        146,
+        0,
+        10,
+        94,
+        252,
+        55,
+        24
+      ],
+      "train_personal": [
+        963,
+        540,
+        858,
+        681,
+        534,
+        545,
+        630,
+        786,
+        589,
+        559
+      ],
+      "train_global": [
+        29,
+        16,
+        24,
+        24,
+        14,
+        19,
+        19,
+        28,
+        13,
+        14
+      ],
+      "test": [
+        19,
+        28,
+        140,
+        73,
+        33,
+        13,
+        22,
+        25,
+        7,
+        0
+      ]
+    },
+    {
+      "client": 11,
+      "raw_train": [
+        14,
+        330,
+        21,
+        9,
+        1,
+        293,
+        696,
+        597,
+        29,
+        1781
+      ],
+      "train_personal": [
+        1522,
+        1838,
+        1529,
+        1517,
+        1510,
+        1801,
+        2205,
+        2107,
+        1537,
+        3289
+      ],
+      "train_global": [
+        52,
+        46,
+        41,
+        50,
+        46,
+        45,
+        64,
+        65,
+        53,
+        103
+      ],
+      "test": [
+        5,
+        38,
+        27,
+        16,
+        0,
+        30,
+        37,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "client": 12,
+      "raw_train": [
+        61,
+        90,
+        300,
+        145,
+        37,
+        7,
+        531,
+        100,
+        518,
+        17
+      ],
+      "train_personal": [
+        784,
+        812,
+        1023,
+        867,
+        761,
+        729,
+        1253,
+        822,
+        1240,
+        739
+      ],
+      "train_global": [
+        26,
+        28,
+        21,
+        30,
+        27,
+        22,
+        40,
+        22,
+        38,
+        16
+      ],
+      "test": [
+        2,
+        21,
+        0,
+        70,
+        35,
+        66,
+        37,
+        1,
+        38,
+        81
+      ]
+    },
+    {
+      "client": 13,
+      "raw_train": [
+        106,
+        756,
+        11,
+        99,
+        409,
+        40,
+        56,
+        0,
+        669,
+        0
+      ],
+      "train_personal": [
+        964,
+        1614,
+        870,
+        958,
+        1267,
+        898,
+        916,
+        858,
+        1527,
+        858
+      ],
+      "train_global": [
+        34,
+        50,
+        25,
+        29,
+        41,
+        20,
+        30,
+        23,
+        38,
+        31
+      ],
+      "test": [
+        7,
+        67,
+        0,
+        165,
+        27,
+        3,
+        71,
+        24,
+        6,
+        7
+      ]
+    },
+    {
+      "client": 14,
+      "raw_train": [
+        254,
+        4,
+        428,
+        11,
+        90,
+        61,
+        1082,
+        35,
+        142,
+        859
+      ],
+      "train_personal": [
+        1441,
+        1191,
+        1614,
+        1197,
+        1276,
+        1247,
+        2269,
+        1221,
+        1328,
+        2046
+      ],
+      "train_global": [
+        44,
+        33,
+        51,
+        40,
+        40,
+        32,
+        64,
+        29,
+        51,
+        60
+      ],
+      "test": [
+        10,
+        1,
+        5,
+        25,
+        116,
+        14,
+        146,
+        100,
+        14,
+        65
+      ]
+    },
+    {
+      "client": 15,
+      "raw_train": [
+        522,
+        982,
+        344,
+        45,
+        227,
+        217,
+        93,
+        219,
+        0,
+        148
+      ],
+      "train_personal": [
+        1641,
+        2101,
+        1463,
+        1164,
+        1345,
+        1336,
+        1212,
+        1338,
+        1119,
+        1266
+      ],
+      "train_global": [
+        57,
+        63,
+        38,
+        35,
+        44,
+        40,
+        40,
+        37,
+        32,
+        33
+      ],
+      "test": [
+        96,
+        32,
+        1,
+        223,
+        53,
+        79,
+        2,
+        55,
+        28,
+        25
+      ]
+    },
+    {
+      "client": 16,
+      "raw_train": [
+        169,
+        442,
+        874,
+        853,
+        591,
+        1051,
+        3,
+        0,
+        124,
+        59
+      ],
+      "train_personal": [
+        1835,
+        2108,
+        2540,
+        2519,
+        2258,
+        2719,
+        1669,
+        1666,
+        1790,
+        1726
+      ],
+      "train_global": [
+        72,
+        56,
+        69,
+        68,
+        64,
+        77,
+        54,
+        55,
+        50,
+        59
+      ],
+      "test": [
+        11,
+        1,
+        45,
+        26,
+        202,
+        21,
+        90,
+        41,
+        54,
+        65
+      ]
+    },
+    {
+      "client": 17,
+      "raw_train": [
+        19,
+        13,
+        349,
+        59,
+        584,
+        13,
+        36,
+        373,
+        857,
+        434
+      ],
+      "train_personal": [
+        1114,
+        1108,
+        1444,
+        1155,
+        1678,
+        1107,
+        1132,
+        1467,
+        1952,
+        1528
+      ],
+      "train_global": [
+        31,
+        36,
+        45,
+        35,
+        38,
+        42,
+        34,
+        43,
+        46,
+        60
+      ],
+      "test": [
+        6,
+        39,
+        26,
+        55,
+        2,
+        20,
+        13,
+        1,
+        116,
+        1
+      ]
+    },
+    {
+      "client": 18,
+      "raw_train": [
+        43,
+        361,
+        194,
+        192,
+        222,
+        22,
+        114,
+        762,
+        43,
+        191
+      ],
+      "train_personal": [
+        902,
+        1219,
+        1051,
+        1049,
+        1079,
+        880,
+        971,
+        1621,
+        900,
+        1048
+      ],
+      "train_global": [
+        25,
+        37,
+        28,
+        40,
+        31,
+        24,
+        26,
+        51,
+        30,
+        29
+      ],
+      "test": [
+        46,
+        15,
+        3,
+        8,
+        49,
+        53,
+        83,
+        74,
+        52,
+        41
+      ]
+    },
+    {
+      "client": 19,
+      "raw_train": [
+        171,
+        128,
+        11,
+        38,
+        13,
+        99,
+        2,
+        692,
+        357,
+        1
+      ],
+      "train_personal": [
+        776,
+        734,
+        617,
+        642,
+        619,
+        703,
+        606,
+        1296,
+        962,
+        605
+      ],
+      "train_global": [
+        33,
+        26,
+        10,
+        20,
+        17,
+        14,
+        20,
+        46,
+        21,
+        19
+      ],
+      "test": [
+        15,
+        138,
+        5,
+        10,
+        6,
+        268,
+        18,
+        45,
+        1,
+        50
+      ]
+    }
+  ],
+  "global_test_n": 10000,
+  "global_test_label_counts": [
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000
+  ],
+  "sha256": {
+    "global_test.pkl": "0a93c64fbf06bf14e5d9ab1f49a76a7a2f75cfc98d11d20ef41eec0c6f5c3d8e",
+    "test/data0.pkl": "b86b2c4f199ffa20d7c1431b0dc62f9eccbe2b6f31f71ba29d16f8a918ea4296",
+    "test/data1.pkl": "2da37b63ef778a761bfbfa02ee5a288594561fb5c8313d4628c43bf830b0bb31",
+    "test/data10.pkl": "3bdd251a9382dd85f96af48932c52925f8764f3f4898f45e5f488e6078a16e02",
+    "test/data11.pkl": "ef08c5df8b848d0d92cf0dc44172289eb329f8fc6bf68f9067b4d3f6cb0431cb",
+    "test/data12.pkl": "bfc643cde140345aefaade117d3e610fd89c2a21758e84b0dab8c85851bdcdf1",
+    "test/data13.pkl": "0d61bb3ed51f3a020af95721964ebe589a013fe9bb4dfa5c64bfd08695b9b92e",
+    "test/data14.pkl": "6c8258b5826daf7c0f04d558c243e097586e3e6cffefa21ac708cdc90267c49c",
+    "test/data15.pkl": "ece457c5dae947274a05191e598494ad5df12dce621ca0ea1ced08713c6568cf",
+    "test/data16.pkl": "f6a68c50e0dc01da43c1094d93300b71ce0a3c7f6b763152ca2113163658ad39",
+    "test/data17.pkl": "a5f17b6e556cb57616b9dcf2b6229b751afa564422d318dc7e7c37fee03b0f48",
+    "test/data18.pkl": "4002bc894f55d9c4e6b0c2a8c0744c5991a94efda0b521f99f1514b218e7bc77",
+    "test/data19.pkl": "a280bac3f9a2b7938411cfddb9398758264b039ab4189c705953ff8f7109674d",
+    "test/data2.pkl": "8bc89fe9cc010129d56ad3d986e6252e0109e1e944fb3c78b32dba60b573b7a9",
+    "test/data3.pkl": "1f62d15027c367634c1bd5695218ebd406ebe1657bd24f5666a6705a9e1dd785",
+    "test/data4.pkl": "03b43bab0bec73b9b6c3fe8b45d869668bf3d568bc926275ad826751b002a505",
+    "test/data5.pkl": "f04dbdd1d99cf865172729e1f79f8d1bf39d1f6c9fa78b69507f02300112b7be",
+    "test/data6.pkl": "774e5f3a7ce7d5c32a63ec47accf3439dcc23ecbf3d94cca63a9a31cf7e9f61d",
+    "test/data7.pkl": "2285e608c6332e155937e3fff87e4badff7293a14565ff4b84d4fa37dcd1d1a2",
+    "test/data8.pkl": "a056e1380dbb340a5390a6192edfb1798e685f745013326c45c03ef32a1410c0",
+    "test/data9.pkl": "8015133c248426027c80843c8a6a1f16d0f3c018c08b4a133e768f36617daa70",
+    "train_global/data0.pkl": "7355ee5b438a396b11ee9ca935474388cae174c7db9fd9aab9d6c3cbc0a802c6",
+    "train_global/data1.pkl": "2d6d51a3ebdd195a8df20a37c6de2d0bf1a77d75243119b70e08eb342fdf3e56",
+    "train_global/data10.pkl": "28627ff5fe6e569fa96979683612bea74bb407bdaa19d56a88bf48a1c3aeb091",
+    "train_global/data11.pkl": "a1f2cdf2e78cf95aab2a956349ab54cb4917add3fddf53d3b8e3558a291b15ef",
+    "train_global/data12.pkl": "1c446eca7df24141fa0df353a3ea6d3a0ecf1329abc69f2caf878ed10018e0a3",
+    "train_global/data13.pkl": "a54e312893cc5066bb49578d5557294ccb1d536dd9da8aeff2a09b7d95c536e6",
+    "train_global/data14.pkl": "a0f0be6d56b1cd14a9f1e12a477fe72a5bac041636228e43a1f25080853e36ee",
+    "train_global/data15.pkl": "ee2bd6097a96f27b6c0de7128a004643eeca5be85e158283a42c3a50af05af1a",
+    "train_global/data16.pkl": "efbc0a38114376d7ad9ec9083d5a37cbf9ac8ec8c74c41ffe2131c6a914567bf",
+    "train_global/data17.pkl": "7e4a3bda94a9a36c66c443b86054cc89395e246e6fed1f5f198b474b4d0d363a",
+    "train_global/data18.pkl": "1586b776017fbacce47d6976c5c11c548c33ec0099cb1cbf00459c76c2f6a1a6",
+    "train_global/data19.pkl": "8ae93b61c9ae35f58722ff20504458b3f0a1483ca6f0436cad62e7e7c59602d5",
+    "train_global/data2.pkl": "7a961e25faf5a50576d87f6f4e7c6edcadf7e7b5a2ea8f51d57a78b4a4b4c53b",
+    "train_global/data3.pkl": "7fb30c445215cce5cbc3a4e5ee780539e863e5d068d9f2abc03b26ee00ca8c4d",
+    "train_global/data4.pkl": "663ad1ce5a188f64af7fbe212bd53bf7857bdc94d368586972dde0b90b612ad5",
+    "train_global/data5.pkl": "e2cf8292ef48bb42fdf6bef5ee362b9184aaede7b6020aafadd9650763ec2085",
+    "train_global/data6.pkl": "51c2865ca8a6a07e627991306dde3dc1be8537981d224a4f88f41b15069b6fa3",
+    "train_global/data7.pkl": "ef97be058fafec439a71d22fab66025c9c40b424a8c990695eff4bd73a89cf91",
+    "train_global/data8.pkl": "d66fb9afecfbf81fdd73bdc37785cabe90a9748b76cb3ed02a487ba29dcc7b73",
+    "train_global/data9.pkl": "21f5f13d2287e6388f2584ce93a0afd3a7c145a07be2e9dd2f44e6ff976280b1",
+    "train_personal/data0.pkl": "6a0cb5560e1a590a0fefe220a11a2cf177063cc148c6bd0d2ea0272e6326aa40",
+    "train_personal/data1.pkl": "767bfee417340b5beb9157edff1b41c523df460474be9c2bfd52811ebd18a5c6",
+    "train_personal/data10.pkl": "f878efbc07f09284d459ba4eeb544ddf453d38c40745df1c556da703c65a1bb3",
+    "train_personal/data11.pkl": "b165cbe96fe37a82c80bd3618a289c533e2730f7c9ea17b43140ae4f2ff08fcd",
+    "train_personal/data12.pkl": "3be775127913e7fb74e64bf363d9d1203df611179cc4dd995e0976c98aeb3703",
+    "train_personal/data13.pkl": "d9d926afbca1e02735c2fe729e928907e3cffcc21f580ab8d3a5988ea1c0beab",
+    "train_personal/data14.pkl": "bcbe28989407c2693199b501698e49551f88de3b945674d3c93646e24b0851da",
+    "train_personal/data15.pkl": "6b54543ab7a604a641a5d42b5cbb4edc2744f53989def48e0c65623f833b2089",
+    "train_personal/data16.pkl": "39a6ee7a279354f9811a53b2a2dd99c275255004292baa6e99b644a49514e326",
+    "train_personal/data17.pkl": "087678de1775c368fd917605e54966c90ea95f600c3976224ef7341a125a80e5",
+    "train_personal/data18.pkl": "df9cce17287b0de176c93500f55a596aa49e7c717e74001356a3f4e2480dc2f7",
+    "train_personal/data19.pkl": "973ba0b2c7bd900c81ab28c5988bd97e3b481cba0e94cffae639fa381c056320",
+    "train_personal/data2.pkl": "1ec852de78c68afae909bde2ff98aca933899a9e6e116abdb0ee852ba0787c20",
+    "train_personal/data3.pkl": "e3db627fc77655918c446ea2066b62782714ed81d9789e5bf10b084bcddd6b69",
+    "train_personal/data4.pkl": "39efaa0a3d005bf2025aa4bd1576ef9e43db9065937ddfdfea1228499c337360",
+    "train_personal/data5.pkl": "9d92dc8f45b71bb5376c34dd9f9ca185c8602d41986256c46ab01deafc8f69dc",
+    "train_personal/data6.pkl": "630ed81e7bc9a86bcae2e154bcecd1a2dcea39d837b6d36c54b40a8f0f0cefdf",
+    "train_personal/data7.pkl": "261733812466143830170f3d9eeebf8784b0d00d86df03a600e3fe9df8a55908",
+    "train_personal/data8.pkl": "2c196079ced115c8939ebfff88f94b6f74999a77ef150c2111f6c98322f6d5fb",
+    "train_personal/data9.pkl": "e27af0d4fe1934c805859ab41cd53c0cf5a109ae55380725010a9efd94777443"
+  },
+  "partition_code_sha256": "5765efcc37051fb4c2685eb80568c2bebd884ff998a9f4e5110ccaf820bc4bbf"
+}
